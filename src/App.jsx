@@ -34,7 +34,7 @@ const products = [
   },
   {
     id: '06', name: 'MINIMAL LONG COAT', category: 'OUTER', price: '₩ 169,000', tone: 'Black',
-    image: 'https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=1000&q=85',
+    image: 'https://images.unsplash.com/photo-1600098865715-24841e84354d?auto=format&fit=crop&w=1000&q=85',
   },
 ]
 
@@ -91,7 +91,7 @@ function App() {
       setError('답변을 받으실 전화번호 또는 이메일을 하나 이상 입력해 주세요.')
       return
     }
-    if (contactEmail.trim() && !/^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/.test(contactEmail.trim())) {
+    if (contactEmail.trim() && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(contactEmail.trim())) {
       setError('올바른 이메일 주소를 입력해 주세요.')
       return
     }
@@ -137,7 +137,7 @@ function App() {
 
       <main id="top">
         <section className="hero">
-          <img className="hero-image" src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=2200&q=90" alt="ROVEN 시즌 룩을 표현한 패션 이미지" />
+          <img className="hero-image" src="https://images.unsplash.com/photo-1495576596703-e0063a132b6e?auto=format&fit=crop&w=2200&q=90" alt="ROVEN 시즌 룩을 표현한 패션 이미지" />
           <div className="hero-shade" />
           <div className="hero-copy">
             <p className="eyebrow">THE FIRST COLLECTION · 2027</p>
@@ -186,7 +186,7 @@ function App() {
         </section>
 
         <section className="campaign">
-          <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=2000&q=85" alt="미니멀 패션 캠페인 이미지" loading="lazy" />
+          <img src="https://images.unsplash.com/photo-1617127365659-c47fa864d8bc?auto=format&fit=crop&w=2000&q=85" alt="미니멀 패션 캠페인 이미지" loading="lazy" />
           <div className="campaign-copy"><p className="section-kicker">ROVEN DAILY</p><h2>Find your<br />own direction.</h2><p>Less noise. More identity.</p></div>
         </section>
 
