@@ -130,7 +130,7 @@ function App() {
         <nav className="nav" aria-label="주요 메뉴">
           <a href="#collection">COLLECTION</a>
           <a href="#about">ABOUT</a>
-          <button className="nav-inquiry" onClick={openInquiry}>CONTACT <span>↗</span></button>
+          <button className="nav-inquiry" onClick={openInquiry}>CONTACT </button>
         </nav>
         <button className="mobile-contact" onClick={openInquiry}>문의하기</button>
       </header>
@@ -143,7 +143,7 @@ function App() {
             <p className="eyebrow">THE FIRST COLLECTION · 2027</p>
             <h1>MOVE<br />FORWARD.</h1>
             <p className="hero-description">오늘의 나를 가장 나답게.<br />시간이 지나도 오래 입을 수 있는 옷을 만듭니다.</p>
-            <a className="light-link" href="#collection">EXPLORE COLLECTION <span>↗</span></a>
+            <a className="light-link" href="#collection">EXPLORE COLLECTION </a>
           </div>
           <div className="hero-index">01 — 06 <span>ROVEN STUDIO</span></div>
         </section>
@@ -192,7 +192,7 @@ function App() {
 
         <section className="contact-strip section-wrap">
           <div><p className="section-kicker">NEED HELP?</p><h2>We are here<br />to help you.</h2></div>
-          <div className="contact-action"><p>상품과 주문에 관한 문의가 있으신가요?<br />카카오 계정으로 로그인한 뒤 문의를 남겨주세요.</p><button onClick={openInquiry} disabled={loginBusy}>{loginBusy ? '로그인 중...' : '문의하기'} <span>↗</span></button>{error && <p className="inline-error">{error}</p>}{feedback && <p className="success-message">{feedback}</p>}</div>
+          <div className="contact-action"><p>상품과 주문에 관한 문의가 있으신가요?<br />카카오 계정으로 로그인한 뒤 문의를 남겨주세요.</p><button onClick={openInquiry} disabled={loginBusy}>{loginBusy ? '로그인 중...' : '문의하기'} </button>{error && <p className="inline-error">{error}</p>}{feedback && <p className="success-message">{feedback}</p>}</div>
         </section>
       </main>
 
@@ -214,7 +214,7 @@ function App() {
               <input id="inquiry-phone" type="tel" value={contactPhone} onChange={(e) => setContactPhone(e.target.value)} placeholder="예: 010-1234-5678" autoComplete="tel" />
               <label htmlFor="inquiry-email">이메일</label>
               <input id="inquiry-email" type="email" value={contactEmail} onChange={(e) => setContactEmail(e.target.value)} placeholder="예: roven@example.com" autoComplete="email" />
-              <div className="form-bottom"><span>{message.length} / 2000</span><button type="submit" disabled={saving}>{saving ? '접수 중...' : '문의 접수하기'} <span>↗</span></button></div>
+              <div className="form-bottom"><span>{message.length} / 2000</span><button type="submit" disabled={saving}>{saving ? '접수 중...' : '문의 접수하기'} </button></div>
               {error && <p className="inline-error">{error}</p>}
             </form>
             <p className="privacy-note">문의 처리를 위해 로그인 정보와 작성하신 내용이 저장됩니다.</p>
